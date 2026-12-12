@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 404" role="img" aria-labelledby="t d">
+  <title id="t">A voice agent at work</title>
+  <desc id="d">Someone says: move standup to ten and tell the team. The agent moves the calendar event, sends the message, checks both, and only then says it is done.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .bar { fill: #c2410c; transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .a, .w { animation-duration: 14s; animation-iteration-count: infinite; animation-timing-function: ease-out; animation-fill-mode: both; }
+      .bar { animation: 14s ease-in-out infinite; }
+      @keyframes talk0 { 0% { transform: scaleY(.12); } 2.86% { transform: scaleY(0.35); } 4.29% { transform: scaleY(1); } 5.71% { transform: scaleY(0.6); } 7.14% { transform: scaleY(0.9); } 8.57% { transform: scaleY(0.35); } 10.00% { transform: scaleY(1); } 11.43% { transform: scaleY(0.6); } 12.86% { transform: scaleY(0.9); } 14.29% { transform: scaleY(0.35); } 15.71% { transform: scaleY(1); } 17.14% { transform: scaleY(0.6); } 18.57% { transform: scaleY(0.9); } 21.43%, 100% { transform: scaleY(.12); } } .b0 { animation-name: talk0; }
+      @keyframes talk1 { 0% { transform: scaleY(.12); } 2.86% { transform: scaleY(0.6); } 4.29% { transform: scaleY(0.35); } 5.71% { transform: scaleY(0.6); } 7.14% { transform: scaleY(1); } 8.57% { transform: scaleY(0.9); } 10.00% { transform: scaleY(1); } 11.43% { transform: scaleY(0.35); } 12.86% { transform: scaleY(0.6); } 14.29% { transform: scaleY(0.35); } 15.71% { transform: scaleY(0.9); } 17.14% { transform: scaleY(1); } 18.57% { transform: scaleY(0.9); } 21.43%, 100% { transform: scaleY(.12); } } .b1 { animation-name: talk1; }
+      @keyframes talk2 { 0% { transform: scaleY(.12); } 2.86% { transform: scaleY(0.35); } 4.29% { transform: scaleY(0.9); } 5.71% { transform: scaleY(0.6); } 7.14% { transform: scaleY(0.9); } 8.57% { transform: scaleY(0.6); } 10.00% { transform: scaleY(1); } 11.43% { transform: scaleY(0.6); } 12.86% { transform: scaleY(1); } 14.29% { transform: scaleY(0.35); } 15.71% { transform: scaleY(1); } 17.14% { transform: scaleY(0.35); } 18.57% { transform: scaleY(0.9); } 21.43%, 100% { transform: scaleY(.12); } } .b2 { animation-name: talk2; }
+      @keyframes w0 { 0%, 2.86% { fill-opacity: 0; } 3.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w0 { animation-name: w0; }
+      @keyframes w1 { 0%, 4.86% { fill-opacity: 0; } 5.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w1 { animation-name: w1; }
+      @keyframes w2 { 0%, 6.86% { fill-opacity: 0; } 7.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w2 { animation-name: w2; }
+      @keyframes w3 { 0%, 8.86% { fill-opacity: 0; } 9.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w3 { animation-name: w3; }
+      @keyframes w4 { 0%, 10.86% { fill-opacity: 0; } 11.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w4 { animation-name: w4; }
+      @keyframes w5 { 0%, 12.86% { fill-opacity: 0; } 13.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w5 { animation-name: w5; }
+      @keyframes w6 { 0%, 14.86% { fill-opacity: 0; } 15.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w6 { animation-name: w6; }
+      @keyframes w7 { 0%, 16.86% { fill-opacity: 0; } 17.93%, 95.00% { fill-opacity: 1; } 98.57%, 100% { fill-opacity: 0; } } .w7 { animation-name: w7; }
+      @keyframes move { 0%, 28.57% { transform: translateY(-62px); } 35.00%, 98.57% { transform: none; } 99.29%, 100% { transform: translateY(-62px); } }
+      .move { animation-name: move; animation-timing-function: ease-in-out; }
+      @keyframes nine { 0%, 33.93% { opacity: 1; } 35.00%, 98.57% { opacity: 0; } 99.29%, 100% { opacity: 1; } }
+      @keyframes ten { 0%, 33.93% { opacity: 0; } 35.00%, 98.57% { opacity: 1; } 99.29%, 100% { opacity: 0; } }
+      .nine { animation-name: nine; } .ten { animation-name: ten; }
+      @keyframes cursor {
+        0%, 20.71% { transform: translate(-60px, 60px); opacity: 0; }
+        22.86% { transform: translate(-60px, 60px); opacity: 1; }
+        27.14%, 28.57% { transform: translate(-434px, -96px); }
+        35.00%, 38.57% { transform: translate(-434px, -34px); }
+        44.29%, 95.00% { transform: none; opacity: 1; }
+        98.57%, 100% { transform: none; opacity: 0; }
+      }
+      .cursor { animation-name: cursor; animation-timing-function: ease-in-out; }
+      @keyframes msg { 0%, 45.71% { opacity: 0; transform: translateY(10px); } 48.21%, 95.00% { opacity: 1; transform: none; } 98.57%, 100% { opacity: 0; transform: none; } } .msg { animation-name: msg; }
+      @keyframes c1 { 0%, 37.14% { opacity: 0; } 39.64%, 95.00% { opacity: 1; transform: none; } 98.57%, 100% { opacity: 0; transform: none; } } .c1 { animation-name: c1; }
+      @keyframes c2 { 0%, 51.43% { opacity: 0; } 53.93%, 95.00% { opacity: 1; transform: none; } 98.57%, 100% { opacity: 0; transform: none; } } .c2 { animation-name: c2; }
+      @keyframes done { 0%, 58.57% { opacity: 0; transform: translateY(6px); } 61.07%, 95.00% { opacity: 1; transform: none; } 98.57%, 100% { opacity: 0; transform: none; } } .done { animation-name: done; }
+    }
+  </style>
+
+  <rect class="bar b0" x="24" y="41" width="4" height="10" rx="2"/><rect class="bar b1" x="31" y="35" width="4" height="22" rx="2"/><rect class="bar b2" x="38" y="29" width="4" height="34" rx="2"/><rect class="bar b0" x="45" y="37" width="4" height="18" rx="2"/><rect class="bar b1" x="52" y="26" width="4" height="40" rx="2"/><rect class="bar b2" x="59" y="33" width="4" height="26" rx="2"/><rect class="bar b0" x="66" y="39" width="4" height="14" rx="2"/><rect class="bar b1" x="73" y="31" width="4" height="30" rx="2"/><rect class="bar b2" x="80" y="40" width="4" height="12" rx="2"/>
+  <text x="104" y="55" font-size="27" font-weight="600" fill="#1f2328"><tspan class="w w0">Move </tspan><tspan class="w w1">standup </tspan><tspan class="w w2">to </tspan><tspan class="w w3">ten </tspan><tspan class="w w4">and </tspan><tspan class="w w5">tell </tspan><tspan class="w w6">the </tspan><tspan class="w w7">team.</tspan></text>
+
+  <rect x="24" y="92" width="388" height="218" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+  <text x="44" y="120" font-size="15" font-weight="600" fill="#1f2328">Calendar</text>
+  <text x="44" y="151" fill="#59636e" font-size="14">9:00</text><line x1="92" x2="396" y1="146" y2="146" stroke="#d1d9e0"/><text x="44" y="213" fill="#59636e" font-size="14">10:00</text><line x1="92" x2="396" y1="208" y2="208" stroke="#d1d9e0"/><text x="44" y="275" fill="#59636e" font-size="14">11:00</text><line x1="92" x2="396" y1="270" y2="270" stroke="#d1d9e0"/>
+  <rect x="250" y="150" width="138" height="54" rx="6" fill="#eff2f5"/><text x="262" y="173" font-size="14" fill="#59636e">Design review</text>
+  <g class="a move"><rect x="98" y="212" width="144" height="54" rx="6" fill="#ffe8dc"/><rect x="98" y="212" width="4" height="54" rx="2" fill="#c2410c"/>
+    <text x="112" y="234" font-size="15" font-weight="600" fill="#1f2328">Standup</text>
+    <text class="a ten" x="112" y="254" font-size="14" fill="#59636e">10:00</text><text class="a nine" x="112" y="254" font-size="14" fill="#59636e" opacity="0">9:00</text></g>
+
+  <rect x="428" y="92" width="388" height="218" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+  <text x="448" y="120" font-size="15" font-weight="600" fill="#1f2328">Team chat</text>
+  <line x1="428" x2="816" y1="134" y2="134" stroke="#d1d9e0"/>
+  <rect x="448" y="150" width="212" height="38" rx="10" fill="#eff2f5"/><text x="462" y="174" font-size="15" fill="#59636e">When are we meeting?</text>
+  <g class="a msg"><rect x="556" y="204" width="240" height="38" rx="10" fill="#ffe8dc"/><text x="570" y="228" font-size="15" fill="#1f2328">Standup moved to 10:00.</text></g>
+  <rect x="448" y="262" width="348" height="34" rx="8" fill="none" stroke="#d1d9e0"/><text x="462" y="284" font-size="14" fill="#59636e">Message the team</text>
+
+  <g class="a cursor"><path d="M628 270l0 20 5-4.6 3.4 7.6 3.6-1.6-3.4-7.4 6.8-.6z" fill="#1f2328" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/></g>
+
+  <g class="a c1"><path d="M28 333l4.5 4.5 8-9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="338" fill="#59636e" font-size="15">The event now starts at 10:00</text></g>
+  <g class="a c2"><path d="M432 333l4.5 4.5 8-9" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="452" y="338" fill="#59636e" font-size="15">The message is in the channel</text></g>
+  <g class="a done"><circle cx="34" cy="379" r="5" fill="#c2410c"/><text x="52" y="386" font-size="20" font-weight="600" fill="#1f2328">Done. Standup is at ten, and the team knows.</text></g>
+</svg>
