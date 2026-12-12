@@ -11,7 +11,9 @@ You talk to them, and they carry out the task in the apps on your computer. I wo
 - **Tools:** giving agents clear, reliable ways to use a desktop and a browser.
 - **Evals:** finding out whether a failed run was the agent's fault or the grader's.
 
-Before this I built backend systems for multimodal generation.
+### Before this: AI video and images
+
+I spent over a year on the backend of an AI video and image product, covering lip sync, talking avatars, image-to-video and upscaling. I built its GPU serving path on Google Cloud and the fallbacks for when a model provider failed.
 
 ### Open source
 
